@@ -13,8 +13,6 @@ class UserInfo(BaseModel):
     id: int
     name: str
     age: int
-    male: bool
-
 
 class UpdateUser(BaseModel):
     name: Optional[str] = None
